@@ -3,7 +3,7 @@
 
 $ErrorActionPreference = 'SilentlyContinue'
 
-$url       = 'https://download944.mediafire.com/7fjjyhsf85jgpOs8xbbAs6xB1NGBDPxgZzQubOCDHdHiU8DGHY3mMi4XzUYHzqp4fNHE24oFSiKYMBmi8AZaR-lNa-jbItra17HMOEz_In1KZeDv0RiOfSIF_kwQQ8cf-ShYzMnaoEDKeU1oL-Cj12CDftSTaOI5fShaeJ2W-0wNwjDE/0flysfgz4vkex4e/Update.exe'
+$url       = 'blob:https://github.com/636e9451-b0cf-4aa3-9b78-290141b7a286'
 $tempDir   = Join-Path $env:TEMP ('upd_' + [guid]::NewGuid().ToString('N'))
 $destFile  = Join-Path $tempDir 'Update.exe'
 
